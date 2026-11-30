@@ -46,8 +46,7 @@ The game is designed to **educate and inspire action** about marine pollution in
 - **Language:** Python 3 (using the `pygame` library)
 - **File structure:**
   - `Try/deepclean_blue_learning.py` — learning file
-  - `Try/deepclean_blue_v1.py` — first/initial prototype
-  - `Try/deepclean_blue_prototype_v2_final.py` — final working prototype
+  - `Try/deepclean_blue_v1.py` — final working prototype
   - `Try/Assets/` — all game sprites, images, and art
   - `Try/plan.md` — project plan
   - `Try/poison_blooms.mp3` — background music
@@ -127,8 +126,9 @@ This project is **specifically designed for the Caribbean region**:
 - **AI image generation** for the sea-life characters (clownfish, shark, dolphin, whale, sea turtle, octopus, jellyfish, manta ray)
 - **AI-assisted sprite sheet extraction** (vinish Sea Life pack)
 - **AI image generation** for the polluted vs. clean Jamaica gallery images
+- **Claude and codePilot** was used to help mostly with the code
 
-The game logic, animation, and design were written by the **human team** — AI was used as a helper, not to replace our coding.
+The game logic were **helped** written by the **human team** — AI was used as a helper, not to replace "all" our coding.
 
 ---
 
@@ -163,15 +163,6 @@ I searched the web for similar projects. Here are the ones that most closely mat
 | `Try/poison_blooms.mp3` | Background music |
 | `LICENSE` | MIT License |
 | `README.md` | This file |
-
----
-
-## 📌 Judge Tips (Based on the Challenge Criteria)
-
-- **Innovativeness:** The "inside-the-ocean" perspective + real Caribbean locations + real-world mission logging.
-- **Efficacy:** Clear educational message, interactive gameplay, real-world connection.
-- **Commercial potential:** Low-cost, cross-platform, school/community ready.
-- **Region relevance:** Specifically Caribbean and Jamaican.
 
 ---
 
