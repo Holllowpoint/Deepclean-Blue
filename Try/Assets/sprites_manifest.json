@@ -1,0 +1,110 @@
+{
+  "game": "Deepclean Blue - prototype v2",
+  "window": [
+    1280,
+    720
+  ],
+  "frame_rate": 60,
+  "source_py": "C:/Users/JDG/OneDrive/Documents/Projects/Try/deepclean_blue_prototype_v2.py",
+  "ocean_bg": "ocean_bg.png",
+  "world_layer": {
+    "file": "world_layer.png",
+    "layer_w": 2048,
+    "layer_h": 1024,
+    "world_w": 12800,
+    "world_h": 7200
+  },
+  "sand": "sand.png",
+  "sheets": [
+    {
+      "name": "fish_swim.png",
+      "w": 96,
+      "h": 60,
+      "frames": 4,
+      "scale": 1.0,
+      "facing_left": true
+    },
+    {
+      "name": "bag_flight.png",
+      "w": 100,
+      "h": 70,
+      "frames": 4,
+      "scale": 1.0,
+      "facing_left": true
+    },
+    {
+      "name": "bottle_bob.png",
+      "w": 80,
+      "h": 90,
+      "frames": 4,
+      "scale": 1.0,
+      "facing_left": true
+    },
+    {
+      "name": "oil_shimmer.png",
+      "w": 110,
+      "h": 70,
+      "frames": 4,
+      "scale": 1.0,
+      "facing_left": true
+    },
+    {
+      "name": "junk_flight.png",
+      "w": 100,
+      "h": 70,
+      "frames": 4,
+      "scale": 1.0,
+      "facing_left": true
+    },
+    {
+      "name": "drain_slime.png",
+      "w": 110,
+      "h": 70,
+      "frames": 4,
+      "scale": 1.0,
+      "facing_left": true
+    },
+    {
+      "name": "dead_fish.png",
+      "w": 120,
+      "h": 70,
+      "frames": 4,
+      "scale": 1.0,
+      "facing_left": true
+    },
+    {
+      "name": "seaweed.png",
+      "w": 480,
+      "h": 60,
+      "frames": 4,
+      "scale": 1.0,
+      "facing_left": true
+    },
+    {
+      "name": "bubble.png",
+      "w": 60,
+      "h": 60,
+      "frames": 4,
+      "scale": 0.6,
+      "facing_left": true
+    },
+    {
+      "name": "sand.png",
+      "w": 320,
+      "h": 160,
+      "frames": 1,
+      "scale": 1.0,
+      "facing_left": true
+    }
+  ],
+  "gallery": [
+    {
+      "name": "clean_beach.jpg",
+      "caption": "The tourist postcard - what Jamaica is often shown as"
+    },
+    {
+      "name": "polluted_jamaica.jpg",
+      "caption": "The reality - rubbish dumps and muddy destroyed swamps where hotels were built"
+    }
+  ]
+}

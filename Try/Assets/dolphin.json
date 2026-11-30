@@ -1,0 +1,358 @@
+{
+ "frames": {
+  "dolphin-swim-00": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 208
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9423
+   },
+   "duration": 100
+  },
+  "dolphin-swim-01": {
+   "frame": {
+    "x": 352,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 208
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9423
+   },
+   "duration": 100
+  },
+  "dolphin-swim-02": {
+   "frame": {
+    "x": 704,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 208
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9423
+   },
+   "duration": 100
+  },
+  "dolphin-swim-03": {
+   "frame": {
+    "x": 1056,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 208
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9423
+   },
+   "duration": 100
+  },
+  "dolphin-swim-04": {
+   "frame": {
+    "x": 1408,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 208
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9423
+   },
+   "duration": 100
+  },
+  "dolphin-swim-05": {
+   "frame": {
+    "x": 1760,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 208
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9423
+   },
+   "duration": 100
+  },
+  "dolphin-swim-06": {
+   "frame": {
+    "x": 2112,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 208
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9423
+   },
+   "duration": 100
+  },
+  "dolphin-swim-07": {
+   "frame": {
+    "x": 2464,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 208
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9423
+   },
+   "duration": 100
+  },
+  "dolphin-swim-08": {
+   "frame": {
+    "x": 2816,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 208
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9423
+   },
+   "duration": 100
+  },
+  "dolphin-swim-09": {
+   "frame": {
+    "x": 3168,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 208
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9423
+   },
+   "duration": 100
+  },
+  "dolphin-swim-10": {
+   "frame": {
+    "x": 3520,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 208
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9423
+   },
+   "duration": 100
+  },
+  "dolphin-swim-11": {
+   "frame": {
+    "x": 3872,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 208
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 208
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9423
+   },
+   "duration": 100
+  }
+ },
+ "animations": {
+  "swim": [
+   "dolphin-swim-00",
+   "dolphin-swim-01",
+   "dolphin-swim-02",
+   "dolphin-swim-03",
+   "dolphin-swim-04",
+   "dolphin-swim-05",
+   "dolphin-swim-06",
+   "dolphin-swim-07",
+   "dolphin-swim-08",
+   "dolphin-swim-09",
+   "dolphin-swim-10",
+   "dolphin-swim-11"
+  ]
+ },
+ "meta": {
+  "app": "https://vinish.dev/",
+  "version": "1.0",
+  "image": "dolphin.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 4224,
+   "h": 208
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "swim",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ],
+  "vinish": {
+   "cell": [
+    352,
+    208
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.9423
+   },
+   "groundLinePx": 196,
+   "pixelsPerMetre": 48,
+   "facing": "right",
+   "fps": {
+    "swim": 10
+   },
+   "loop": {
+    "swim": true
+   }
+  }
+ }
+}

@@ -139,7 +139,7 @@ def create_pollution_away_from(player_x, player_y, kind):
 def create_starting_pollution(player_x, player_y):
     """Scatter hazards through the sea, not just in the starting view."""
     hazards = []
-    while len(hazards) < 100:
+    while len(hazards) < 80:
         kind = random.choice(POLLUTION_KINDS)
         hazards.append(create_pollution_away_from(player_x, player_y, kind))
     return hazards
