@@ -645,7 +645,7 @@ class Game:
     def __init__(self):
         pygame.init()
         self.screen = pygame.display.set_mode((WINDOW_W, WINDOW_H))
-        pygame.display.set_caption("DeepClean Blue - Prototype v3")
+        pygame.display.set_caption("DeepClean Blue")
         self.clock = pygame.time.Clock()
         self.title_font = pygame.font.Font(None, 44)
         self.body_font = pygame.font.Font(None, 26)
@@ -1170,7 +1170,7 @@ class Game:
     def draw_hud(self):
         scr = self.screen
         pygame.draw.rect(scr, DEEP_BLUE, (0, 0, WINDOW_W, TOP_BAR_H))
-        draw_text(scr, self.small_font, "DEEP CLEAN BLUE", WHITE, (20, 14), shadow=False)
+        draw_text(scr, self.small_font, "DEEPCLEAN BLUE", WHITE, (20, 14), shadow=False)
         depth = max(0, (self.player.y - SURFACE_Y) / 20)
         draw_text(scr, self.small_font, f"Caribbean Sea  |  {self.region}  |  Depth {depth:0.0f} m",
                   MUTED_WHITE, (20, 46), shadow=False)
