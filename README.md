@@ -13,7 +13,36 @@
 The game is designed to **educate and inspire action** about marine pollution in Jamaica and the Caribbean, while being fun enough for children and beginners to play.
 
 ---
+## Current Look
 
+
+**Welcome Screen**
+![alt text](game-01-welcome-screen.png)
+
+**Kingston Habour**
+![alt text](game-02-harbour-play.png)
+
+**Plastic Bag Info**
+![alt text](game-03-plastic-bag-education.png)
+
+**Plastic Bottle Info**
+![alt text](game-04-plastic-bottle-education.png)
+
+**Coral Reef**
+![alt text](game-05-coral-reef.png)
+
+**Next World Portal**
+![alt text](game-06-ring-structure.png)
+
+**Chasing Shark**
+![alt text](game-07-shark.png)
+
+**Game Over**
+![alt text](game-08-game-over.png)
+
+
+
+---
 ## 🕹️ How It Works
 
 ### Gameplay
@@ -47,9 +76,8 @@ The game is designed to **educate and inspire action** about marine pollution in
 - **File structure:**
   - `Try/deepclean_blue_learning.py` — learning file
   - `Try/deepclean_blue_v1.py` — final working prototype
-  - `Try/Assets/` — all game sprites, images, and art
+  - `Try/Assets/` — all game sprites, images, art, and background music.
   - `Try/plan.md` — project plan
-  - `Try/poison_blooms.mp3` — background music
   - `README.md` — this file
 
 ### Requirements to Run
@@ -159,8 +187,7 @@ I searched the web for similar projects. Here are the ones that most closely mat
 | `Try/deepclean_blue_v1.py` | Latest working version |
 | `Try/deepclean_blue_learning.py` | Learning file |
 | `Try/plan.md` | Project plan |
-| `Try/Assets/` | All game sprites and images |
-| `Try/poison_blooms.mp3` | Background music |
+| `Try/Assets/` | All game sprites, images and music |
 | `LICENSE` | MIT License |
 | `README.md` | This file |
 

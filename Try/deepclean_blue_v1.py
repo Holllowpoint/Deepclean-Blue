@@ -30,7 +30,7 @@ import pygame
 # ---------------------------------------------------------------------------
 BASE = Path(__file__).resolve().parent
 ASSETS = BASE / "Assets"
-SONG = BASE / "poison_blooms.mp3"
+SONG = ASSETS / "poison_blooms.mp3"
 
 WINDOW_W, WINDOW_H = 1280, 720
 TOP_BAR_H = 90
