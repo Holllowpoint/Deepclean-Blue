@@ -1,15 +1,6 @@
 """
 deepclean_blue_prototype_v3.py
 ==============================
-Working, more realistic Pygame prototype of DeepClean Blue.
-
-Put this file next to your ``Assets`` folder and ``poison_blooms.mp3`` and run:
-
-    python deepclean_blue_prototype_v3.py
-
-Everything is optional: if a sprite, the music file, or the whole Assets
-folder is missing, the game draws its own underwater art instead of crashing.
-
 Controls
     WASD / arrow keys ... swim            Hold left mouse ... swim toward cursor
     P ................... pause           R ... restart       Esc ... quit

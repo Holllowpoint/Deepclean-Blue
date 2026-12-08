@@ -129,7 +129,7 @@ Players learn to reduce, reuse, and recycle — and to join real clean-up effort
   - Scouting and youth groups
 
 ### Wider Application
-- **Education:** Proven tool for teaching marine ecology to students.
+- **Education:** Tool for teaching marine ecology to students.
 - **Community:** Can be adapted for local clean-up campaigns.
 - **Data collection:** Mission points could be linked to real-world actions (educational, not commercial).
 - **Future expansion:** Could become a platform with levels for different Caribbean islands.
