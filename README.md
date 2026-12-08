@@ -17,28 +17,28 @@ The game is designed to **educate and inspire action** about marine pollution in
 
 
 **Welcome Screen**
-![alt text](game-01-welcome-screen.png)
+![Current_Look/game-01-welcome-screen.png](Current_Look/game-01-welcome-screen.png)
 
 **Kingston Habour**
-![alt text](game-02-harbour-play.png)
+![Current_Look/game-02-harbour-play.png](Current_Look/game-02-harbour-play.png)
 
 **Plastic Bag Info**
-![alt text](game-03-plastic-bag-education.png)
+![game-03-plastic-bag-education.png](Current_Look/game-03-plastic-bag-education.png)
 
 **Plastic Bottle Info**
-![alt text](game-04-plastic-bottle-education.png)
+![game-04-plastic-bottle-education.png](Current_Look/game-04-plastic-bottle-education.png)
 
 **Coral Reef**
-![alt text](game-05-coral-reef.png)
+![game-05-coral-reef.png](Current_Look/game-05-coral-reef.png)
 
 **Next World Portal**
-![alt text](game-06-ring-structure.png)
+![game-06-ring-structure.png](Current_Look/game-06-ring-structure.png)
 
 **Chasing Shark**
-![alt text](game-07-shark.png)
+![game-07-shark.png](Current_Look/game-07-shark.png)
 
 **Game Over**
-![alt text](game-08-game-over.png)
+![game-08-game-over.png](Current_Look/game-08-game-over.png)
 
 
 
