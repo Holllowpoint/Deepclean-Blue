@@ -13,8 +13,16 @@ import json
 import math
 import random
 from pathlib import Path
+import ctypes
+import sys
 
 import pygame
+
+
+if sys.platform == "win32":
+    hwnd = ctypes.windll.kernel32.GetConsoleWindow()
+    if hwnd != 0:
+        ctypes.windll.user32.ShowWindow(hwnd, 0)  # 0 = SW_HIDE
 
 # ---------------------------------------------------------------------------
 # Config

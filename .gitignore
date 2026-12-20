@@ -21,4 +21,4 @@ build/
 dist/
 
 # Optional: uncomment if you don't want the generated spec file in Git
-# *.spec
+*.spec
