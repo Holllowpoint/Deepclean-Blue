@@ -10,7 +10,9 @@ import pygame
 from pathlib import Path
 
 
-SONG_PATH = Path(__file__).with_name("poison_blooms.mp3")
+BASE = Path(__file__).resolve().parent
+ASSETS = BASE / "Assets"
+SONG_PATH = ASSETS / "poison_blooms.mp3"
 
 # These constants keep the window size and game speeds easy to adjust.
 WINDOW_WIDTH = 1280
