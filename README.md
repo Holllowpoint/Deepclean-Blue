@@ -5,6 +5,19 @@
 > *"Play as a small fish, dodge pollution, clean the sea, and earn real-world mission points."*
 
 ---
+## INDIVIDUALS INVOLVED
+Team Name: Raven Coders
+
+Shane Edwards, Omar Grant - Coach
+
+Jamie Grant - Captain
+
+My-Kayla Edwards
+
+Karlus Hall
+
+Keneila Bernard
+
 
 ## 📖 What the Project Is
 
